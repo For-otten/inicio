@@ -1,0 +1,18 @@
+export const site = {
+  name: 'Adriano Vicentini Júnior',
+  shortName: 'Adriano Vicentini',
+  handle: 'For-otten',
+  email: 'dev.vicentini@outlook.com',
+  resumeFile: 'adriano-vicentini-junior-curriculo.pdf',
+  github: 'https://github.com/For-otten',
+  githubOrg: 'https://github.com/Doorpi',
+  linkedin: 'https://www.linkedin.com/in/vicentiniadriano/',
+  x: 'https://twitter.com/For_otten',
+  doorpi: 'https://doorpi.github.io',
+  doorpiRepo: 'https://github.com/Doorpi/Doorpi',
+  doorpiSiteRepo: 'https://github.com/Doorpi/doorpi.github.io',
+  doorpiDownload: 'https://github.com/Doorpi/Doorpi/releases',
+  doorpiIssues: 'https://github.com/Doorpi/Doorpi/issues/new',
+  playniteRepo: 'https://github.com/For-otten/DescriptionLocalizer-PlayniteExtension',
+  playniteReleases: 'https://github.com/For-otten/DescriptionLocalizer-PlayniteExtension/releases',
+} as const
