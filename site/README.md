@@ -19,7 +19,7 @@ pública do GitHub.
 - Páginas estáticas em português (`/`) e inglês (`/en.html`), com troca de idioma por link
 - Calendário de contribuições, commits e releases recentes e downloads do Description Localizer.
   Os dados vêm de um snapshot incluído no build.
-- Currículo profissional em PDF, servido diretamente pelo site
+- Currículo profissional em PDF em português e inglês, servido diretamente pelo site
 - Layout responsivo, navegação por teclado, skip link e link ativo por seção
 - SEO: conteúdo pré-renderizado, Open Graph, JSON-LD `ProfilePage` e, com `SITE_URL`,
   canonical, hreflang e sitemap
@@ -92,7 +92,8 @@ legacy/
   faltando.
 - **Projetos**: `src/data/projects.ts` (destaques, outros projetos, stack e links).
 - **Links e e-mail**: `src/data/site.ts`.
-- **Currículo**: substitua o PDF em `public/adriano-vicentini-junior-curriculo.pdf` para atualizar o link das duas versões.
+- **Currículo**: substitua `public/adriano-vicentini-junior-curriculo.pdf` ou
+  `public/adriano-vicentini-junior-resume.pdf` para atualizar o documento do idioma correspondente.
 - **Imagens**: adicione em `public/media/...` e referencie com o helper `asset()` para
   respeitar o `base` do Vite.
 

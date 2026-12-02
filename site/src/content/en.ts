@@ -42,7 +42,7 @@ export const en: Copy = {
       email: 'Email me',
       github: 'GitHub',
       linkedin: 'LinkedIn',
-      resume: 'Résumé (PDF, PT-BR)',
+      resume: 'Résumé (PDF)',
     },
   },
   about: {

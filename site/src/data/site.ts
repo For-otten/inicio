@@ -3,7 +3,10 @@ export const site = {
   shortName: 'Adriano Vicentini',
   handle: 'For-otten',
   email: 'dev.vicentini@outlook.com',
-  resumeFile: 'adriano-vicentini-junior-curriculo.pdf',
+  resumeFiles: {
+    pt: 'adriano-vicentini-junior-curriculo.pdf',
+    en: 'adriano-vicentini-junior-resume.pdf',
+  },
   github: 'https://github.com/For-otten',
   githubOrg: 'https://github.com/Doorpi',
   linkedin: 'https://www.linkedin.com/in/vicentiniadriano/',

@@ -5,7 +5,7 @@ import { site } from '../data/site'
 import { GithubIcon, LinkedinIcon } from './BrandIcons'
 
 export function Hero() {
-  const { t } = useSite()
+  const { t, lang } = useSite()
 
   return (
     <section id="top" className="container-page pb-8 pt-10 sm:pt-12 lg:pb-10 lg:pt-16">
@@ -39,10 +39,10 @@ export function Hero() {
               <span className="sr-only">({t.common.newTab})</span>
             </a>
             <a
-              href={asset(site.resumeFile)}
+              href={asset(site.resumeFiles[lang])}
               target="_blank"
               rel="noopener noreferrer"
-              hrefLang="pt-BR"
+              hrefLang={t.meta.lang}
               className="no-print link inline-flex min-h-9 items-center gap-1.5 whitespace-nowrap"
             >
               <FileText size={14} aria-hidden="true" />
